@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi 👋, I'm Madhan S
 
-<!--
-**Maddy-0710/Maddy-0710** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 About Me
 
-Here are some ideas to get you started:
+🎓 B.Tech Information Technology Student
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Passionate Full-Stack Developer
+
+🤖 AI Enthusiast
+
+🌱 Currently learning React, Node.js, Express.js, and MySQL
+
+🎯 Goal: Become a Software Engineer
+
+---
+
+## 📫 Connect with Me
+
+- 📧 Email: madhan13191@gmail.com
+- 💼 LinkedIn: https://www.linkedin.com/in/madhan-saravanan-97297a330/
